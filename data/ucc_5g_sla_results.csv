@@ -1,0 +1,6 @@
+slice_id,slice_type,link_state,avg_latency_ms,max_latency_ms,sla_pass_pct,target_path
+SLICE-CIT-02,eMBB,BACKUP_IPSEC_LO,35.84,43.98,100.0,5G_Core_UPF -> PublicCloud_VPC
+SLICE-CIT-02,eMBB,PRIMARY_LINK,31.63,40.99,100.0,5G_Core_UPF -> PublicCloud_VPC
+SLICE-GOV-01,URLLC,BACKUP_IPSEC_LO,8.06,9.79,100.0,Local_MEC_UPF -> OnPrem_SpineLeaf
+SLICE-GOV-01,URLLC,PRIMARY_LINK,7.36,9.36,100.0,Local_MEC_UPF -> OnPrem_SpineLeaf
+SLICE-IOT-03,mMTC,PRIMARY_LINK,98.14,123.87,100.0,Regional_GW -> Cloud_Telemetry
