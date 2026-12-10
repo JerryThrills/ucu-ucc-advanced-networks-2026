@@ -17,8 +17,8 @@
 
 ## How to Run (from `ucu_ucc_network_exam/`)
 
-python scripts/m1_vulnerability_audit.py
-python scripts/m2_vlan_subnet_validator.py
-python scripts/m3_nac_firewall_ips_sim.py
-python scripts/m4_ucc_hybrid_5g_sim.py
-python scripts/m5_generate_charts.py
+py scripts/m1_vulnerability_audit.py
+py scripts/m2_vlan_subnet_validator.py
+py scripts/m3_nac_firewall_ips_sim.py
+py scripts/m4_ucc_hybrid_5g_sim.py
+py scripts/m5_generate_charts.py
